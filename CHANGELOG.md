@@ -29,7 +29,7 @@ number.
   duplicate chats. The find-or-create now resolves to the oldest existing
   thread and a DB unique index makes the one-conversation-per-contact
   rule authoritative. The same hardening was applied to the public-API
-  conversation resolver. (Issue #363)
+  conversation resolver.
 
 ## [0.8.0] — 2026-07-08
 
@@ -156,7 +156,7 @@ returned to the client after saving.
 
 ## [0.4.0] — 2026-07-01
 
-Completes the public API (#245): **outbound event webhooks** so
+Completes the public API: **outbound event webhooks** so
 automations can *react* to activity instead of polling.
 
 ### Added
@@ -311,7 +311,7 @@ always did.
   webhook, the form, import, and any future path all agree. Existing
   duplicates are merged into the oldest contact on upgrade (their
   conversations, deals, notes, and tags are re-pointed, nothing is
-  lost). Closes #212.
+  lost).
 - **Configurable default deal currency.** Each account can now pick
   its default currency under **Settings → Deals** (admin+); the app
   previously hardcoded USD throughout. New deals default to it, and
@@ -459,9 +459,7 @@ when two users on the same instance saved the same WhatsApp
   number, the webhook lookup distinguishes 0 rows from ≥2 rows and
   logs the conflicting `user_id`s, and a new DB constraint
   (`UNIQUE(phone_number_id)`) prevents the bad state at the storage
-  layer. Reported in
-  #136, fixed in
-  #143.
+  layer.
 
 ### Migration required
 

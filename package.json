@@ -2,7 +2,7 @@
   "name": "team-chat",
   "version": "0.8.0",
   "private": true,
-  "description": "Self-hostable CRM template for WhatsApp built on Next.js and Supabase — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations.",
+  "description": "Team Chat: shared WhatsApp inbox with sales follow-up.",
   "license": "MIT",
   "keywords": [
     "crm",
@@ -45,7 +45,7 @@
     "linkify-react": "^4.4.0",
     "linkifyjs": "^4.4.0",
     "lucide-react": "^1.70.0",
-    "next": "16.3.8",
+    "next": "16.5.3",
     "next-intl": "^4.14.9",
     "opus-recorder": "^8.0.5",
     "react": "19.2.4",
@@ -64,7 +64,7 @@
     "@types/react-dom": "^19",
     "@types/web-push": "^3.6.4",
     "eslint": "^9",
-    "eslint-config-next": "16.3.8",
+    "eslint-config-next": "16.5.3",
     "prettier": "^3.10.1",
     "prettier-plugin-tailwindcss": "^0.8.1",
     "tailwindcss": "^4",
@@ -85,6 +85,7 @@
     "proxy-addr": "^2.0.8",
     "@modelcontextprotocol/sdk": "^1.31.0",
     "undici": "^7.29.1",
-    "source-map-js": "^1.2.2"
+    "source-map-js": "^1.2.2",
+    "eslint-plugin-react-hooks": "7.0.1"
   }
 }

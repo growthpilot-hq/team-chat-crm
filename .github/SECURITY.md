@@ -45,8 +45,8 @@ Out of scope:
 - Issues that require a pre-compromised deployment (e.g. a leaked
   service-role key) unless they widen the blast radius beyond the initial
   compromise.
-- Social engineering, physical attacks, or third-party services your fork
-  adds after deploy.
+- Social engineering, physical attacks, or third-party services you
+  add after deploy.
 
 ## Safe harbor
 
