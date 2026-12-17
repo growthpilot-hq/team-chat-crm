@@ -1,0 +1,23 @@
+{
+  "regions": [
+    "sin1"
+  ],
+  "crons": [
+    {
+      "path": "/api/team/refresh-tags",
+      "schedule": "*/10 * * * *"
+    },
+    {
+      "path": "/api/automations/cron",
+      "schedule": "*/5 * * * *"
+    },
+    {
+      "path": "/api/flows/cron",
+      "schedule": "0 * * * *"
+    },
+    {
+      "path": "/api/team/followups/cron",
+      "schedule": "*/15 * * * *"
+    }
+  ]
+}

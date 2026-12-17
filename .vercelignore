@@ -1,0 +1,7 @@
+.env*
+node_modules
+.next
+coverage
+.git
+mcp-server
+*.tsbuildinfo
