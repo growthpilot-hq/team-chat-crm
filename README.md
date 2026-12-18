@@ -37,6 +37,6 @@ Next.js 16, React 19, TypeScript, Tailwind v4 and Supabase.
 
 ## License
 
-[MIT](./LICENSE). Keep the LICENSE file with every copy.
+Proprietary. Copyright GrowthPilot, all rights reserved. See [LICENSE](./LICENSE). Some parts come from open-source software under its own licence; see [THIRD_PARTY_NOTICES.md](./THIRD_PARTY_NOTICES.md).
 
 WhatsApp is a trademark of Meta. Team Chat is not affiliated with Meta.
