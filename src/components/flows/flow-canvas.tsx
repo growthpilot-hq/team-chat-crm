@@ -38,7 +38,6 @@
 
 import { Fragment, useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import {
-  applyNodeChanges,
   Background,
   BackgroundVariant,
   Controls,
@@ -52,7 +51,7 @@ import {
   type Connection,
   type Node as RfNode,
   type Edge as RfEdge,
-  type NodeChange,
+  type NodeChangeset,
   type NodeProps,
   type OnNodeDrag,
 } from '@xyflow/react';
@@ -382,8 +381,8 @@ function FlowCanvasInner() {
   }, [builderNodes]);
 
   const handleNodesChange = useCallback(
-    (changes: NodeChange<RfNode<NodeData>>[]) => {
-      setRfNodes((nodes) => applyNodeChanges(changes, nodes));
+    (changes: NodeChangeset<RfNode<NodeData>>) => {
+      setRfNodes((nodes) => changes.applyTo(nodes));
     },
     []
   );
